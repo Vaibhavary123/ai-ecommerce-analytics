@@ -33,6 +33,7 @@ dataset = dataset.drop([
 # =========================
 y = dataset['order_status']
 X = dataset.drop(['order_status'], axis=1).values
+print(X)
 
 # =========================
 # 6. Encode target variable
